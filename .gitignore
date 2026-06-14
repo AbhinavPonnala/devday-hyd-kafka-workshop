@@ -38,3 +38,6 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+.kafka_data/
+.localstack/
